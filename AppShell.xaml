@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="InventoryAppMaui.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:InventoryAppMaui"
+    Shell.FlyoutBehavior="Disabled"
+    Title="InventoryAppMaui">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+    <ShellContent
+        Title="Shop"
+        ContentTemplate="{DataTemplate local:ShopPage}"
+        Route="ShopPage" />
+
+</Shell>

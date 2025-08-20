@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="InventoryAppMaui.ManageInventoryPage"
+             Title="Manage Inventory">
+
+    <StackLayout Padding="10">
+        <Label Text="Manage Inventory" FontSize="Large" HorizontalOptions="Center" />
+
+        <Label Text="Create Item" FontSize="Medium" />
+        <Entry x:Name="CreateItemIdEntry" Placeholder="Item ID" Keyboard="Numeric" />
+        <Entry x:Name="CreateItemNameEntry" Placeholder="Name" />
+        <Entry x:Name="CreateItemDescriptionEntry" Placeholder="Description" />
+        <Entry x:Name="CreateItemPriceEntry" Placeholder="Price" Keyboard="Numeric" />
+        <Entry x:Name="CreateItemQuantityEntry" Placeholder="Quantity" Keyboard="Numeric" />
+        <Switch x:Name="CreateItemBOGOSwitch" />
+        <Label Text="Buy-One-Get-One-Free" />
+        <Entry x:Name="CreateItemMarkdownEntry" Placeholder="Markdown Amount" Keyboard="Numeric" />
+        <Button Text="Create Item" Clicked="OnCreateItemClicked" />
+
+        <Label Text="Items:" FontSize="Medium" Margin="10,0,0,0" />
+        <Label x:Name="ItemsDisplayLabel" Text="" />
+
+        <Label Text="Update Item" FontSize="Medium" Margin="10,0,0,0" />
+        <Entry x:Name="UpdateItemIdEntry" Placeholder="Item ID" Keyboard="Numeric" />
+        <Entry x:Name="UpdateItemNameEntry" Placeholder="Name" />
+        <Entry x:Name="UpdateItemDescriptionEntry" Placeholder="Description" />
+        <Entry x:Name="UpdateItemPriceEntry" Placeholder="Price" Keyboard="Numeric" />
+        <Entry x:Name="UpdateItemQuantityEntry" Placeholder="Quantity" Keyboard="Numeric" />
+        <Switch x:Name="UpdateItemBOGOSwitch" />
+        <Label Text="Buy-One-Get-One-Free" />
+        <Entry x:Name="UpdateItemMarkdownEntry" Placeholder="Markdown Amount" Keyboard="Numeric" />
+        <Button Text="Update Item" Clicked="OnUpdateItemClicked" />
+
+        <Label Text="Delete Item" FontSize="Medium" Margin="10,0,0,0" />
+        <Entry x:Name="DeleteItemIdEntry" Placeholder="Item ID" Keyboard="Numeric" />
+        <Button Text="Delete Item" Clicked="OnDeleteItemClicked" />
+
+        <Button Text="Refresh Items" Clicked="OnRefreshItemsClicked" Margin="10,0,0,0" />
+    </StackLayout>
+
+</ContentPage>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="InventoryAppMaui.ShopPage"
+             Title="Shop">
+
+    <StackLayout Padding="10">
+        <Label Text="Shop" FontSize="Large" HorizontalOptions="Center" />
+
+        <Label Text="Manage Carts" FontSize="Medium" />
+        <Entry x:Name="NewCartNameEntry" Placeholder="New Cart Name" />
+        <Button Text="Create Cart" Clicked="OnCreateCartClicked" />
+        <Picker x:Name="CartPicker" Title="Select Cart" SelectedIndexChanged="OnCartPickerSelectedIndexChanged" />
+        <Button Text="Delete Selected Cart" Clicked="OnDeleteCartClicked" />
+
+        <Label Text="Add Item to Cart" FontSize="Medium" Margin="10,0,0,0" />
+        <Entry x:Name="AddItemIdEntry" Placeholder="Item ID" Keyboard="Numeric" />
+        <Entry x:Name="AddItemQuantityEntry" Placeholder="Quantity" Keyboard="Numeric" />
+        <Button Text="Add to Cart" Clicked="OnAddToCartClicked" />
+
+        <Label Text="Remove Item from Cart" FontSize="Medium" Margin="10,0,0,0" />
+        <Entry x:Name="RemoveItemIdEntry" Placeholder="Item ID" Keyboard="Numeric" />
+        <Button Text="Remove from Cart" Clicked="OnRemoveFromCartClicked" />
+
+        <Label Text="Current Cart:" FontSize="Medium" Margin="10,0,0,0" />
+        <Label x:Name="CartDisplayLabel" Text="" />
+
+        <Label Text="Total Price:" FontSize="Medium" Margin="10,0,0,0" />
+        <Label x:Name="TotalPriceLabel" Text="$0.00" />
+
+        <Button Text="View Cart" Clicked="OnViewCartClicked" Margin="10,0,0,0" />
+        <Button Text="Checkout" Clicked="OnCheckoutClicked" />
+
+        <Label Text="Itemized Receipt:" FontSize="Medium" Margin="10,0,0,0" />
+        <Label x:Name="ReceiptLabel" Text="" />
+    </StackLayout>
+
+</ContentPage>
+

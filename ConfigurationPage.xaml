@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="InventoryAppMaui.ConfigurationPage"
+             Title="Configuration">
+
+    <StackLayout Padding="10">
+        <Label Text="Configuration" FontSize="Large" HorizontalOptions="Center" />
+
+        <Label Text="Tax Rate (%)" FontSize="Medium" />
+        <Entry x:Name="TaxRateEntry" Placeholder="Enter tax rate" Keyboard="Numeric" />
+        <Button Text="Save" Clicked="OnSaveClicked" />
+
+        <Label Text="Configurations saved successfully!" x:Name="ConfirmationLabel" IsVisible="False" TextColor="Green" />
+    </StackLayout>
+
+</ContentPage>
